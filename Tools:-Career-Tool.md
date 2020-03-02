@@ -2,9 +2,9 @@ In 2019 Sebastian Stoff (Graz) developed a timeline visualisation based on the A
 
 ### Usage of the prosopogrAPhI
 Used endpoints:
-- /ipif/persons/name?suche=MY_SEARCH_PARAM
+- /ipif/persons/?name=MY_SEARCH_PARAM
   (for querying PersonsResponse type see OpenApi specification)
-- /ipif/statements/personId?personId=PERSON_ID
+- /ipif/statements/?personId=PERSON_ID
   (for querying Person type according to the OpenAPI specification)
 
 ### Description
