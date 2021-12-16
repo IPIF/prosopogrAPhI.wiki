@@ -1,6 +1,6 @@
 Welcome to the prosopogrAPhI wiki!
 
-You find some implementation examples in the [Tools section](../Tools)
+You find some implementation examples in the [Tools section](https://github.com/GVogeler/prosopogrAPhI/wiki/Tools)
 
 This is just random information collection.
 
